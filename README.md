@@ -102,7 +102,6 @@ LangChain · FAISS · Neo4j · Groq — [repository →](https://github.com/Deep
 </p>
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=DeepPandya30&show_icons=true&hide_border=true&bg_color=0b1f3a&title_color=c9a44c&icon_color=c9a44c&text_color=e7e1d3&border_radius=16" alt="GitHub stats"/>
   <img height="160" src="https://streak-stats.demolab.com?user=DeepPandya30&hide_border=true&background=0b1f3a&ring=c9a44c&fire=c9a44c&currStreakNum=fbfaf7&sideNums=fbfaf7&currStreakLabel=c9a44c&sideLabels=e7e1d3&dates=8a94a6&stroke=1f3a5f&border_radius=16" alt="Streak"/>
 </p>
 
